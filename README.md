@@ -1,7 +1,9 @@
 # James Mutai M'Igweta - Portfolio
 
 **Machine Learning Researcher | AI/ML Developer | Python Developer**
+
 Nairobi, Kenya | Available for remote opportunities
+
 Email: jjamesigwe3@gmail.com
 
 ## Documents
@@ -17,15 +19,19 @@ ML and software developer with experience in text classification, sentiment anal
 ## Selected Projects
 
 **AI Chat Summarizer** (Python, React, TensorFlow, NLP)
+
 An application that processes text and generates concise summaries using NLP techniques.
 
 **Machine Learning Product Recommender** (Python, Scikit-learn)
+
 A recommendation system that uses purchase-history data and clustering to identify patterns and support product recommendations.
 
 **Smart Task Manager** (MongoDB, Express.js, React, Node.js)
+
 A task-management application with user authentication, task tracking, REST APIs, and database integration.
 
 **E-Commerce Dashboard** (PostgreSQL, Node.js, React, Chart.js)
+
 A dashboard for presenting and monitoring e-commerce information, with database records connected to interactive visualizations.
 
 ## Teaching
